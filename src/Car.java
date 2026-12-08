@@ -1,5 +1,3 @@
-import javax.xml.crypto.dsig.keyinfo.KeyInfoFactory;
-
 public class Car {
     private String brand;
     private String model;
@@ -19,7 +17,7 @@ public class Car {
     }
     public Car(){
     }
-    public Car(String brand,String model,int year,double price,int,speed){
+    public Car(String brand,String model,int year,double price, int speed){
         this.brand=brand;
         this.model=model;
         this.year=year;
